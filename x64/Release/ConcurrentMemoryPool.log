@@ -1,0 +1,8 @@
+﻿  PageCache.cpp
+D:\code\ConcurrentMemoryPool\ConcurrentMemoryPool\PageCache.cpp(16,13): warning C4267: “初始化”: 从“size_t”转换到“int”，可能丢失数据
+  正在生成代码
+  7 of 264 functions ( 2.7%) were compiled, the rest were copied from previous compilation.
+    0 functions were new in current compilation
+    6 functions had inline decision re-evaluated but remain unchanged
+  已完成代码的生成
+  ConcurrentMemoryPool.vcxproj -> D:\code\ConcurrentMemoryPool\x64\Release\ConcurrentMemoryPool.exe

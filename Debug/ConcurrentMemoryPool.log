@@ -1,0 +1,23 @@
+﻿  CentralCache.cpp
+D:\code\ConcurrentMemoryPool\ConcurrentMemoryPool\Common.h(224,21): warning C4018: “<”: 有符号/无符号不匹配
+  (编译源文件“CentralCache.cpp”)
+  
+  ObjectPool.h
+D:\code\ConcurrentMemoryPool\ConcurrentMemoryPool\Common.h(224,21): warning C4018: “<”: 有符号/无符号不匹配
+  (编译源文件“ObjectPool.h”)
+  
+  PageCache.cpp
+D:\code\ConcurrentMemoryPool\ConcurrentMemoryPool\PageCache.cpp(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+D:\code\ConcurrentMemoryPool\ConcurrentMemoryPool\Common.h(224,21): warning C4018: “<”: 有符号/无符号不匹配
+  (编译源文件“PageCache.cpp”)
+  
+  ThreadCache.cpp
+D:\code\ConcurrentMemoryPool\ConcurrentMemoryPool\Common.h(224,21): warning C4018: “<”: 有符号/无符号不匹配
+  (编译源文件“ThreadCache.cpp”)
+  
+  benchmark.cpp
+D:\code\ConcurrentMemoryPool\ConcurrentMemoryPool\Common.h(224,21): warning C4018: “<”: 有符号/无符号不匹配
+  (编译源文件“benchmark.cpp”)
+  
+  正在生成代码...
+  ConcurrentMemoryPool.vcxproj -> D:\code\ConcurrentMemoryPool\Debug\ConcurrentMemoryPool.exe
